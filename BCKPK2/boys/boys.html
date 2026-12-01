@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Boys — NEON // STORE</title>
+    <link rel="stylesheet" href="boys.css">
+</head>
+<body>
+    <div id="am">
+        <!-- Sticky Navigation Header -->
+        <header class="shop-header">
+            <button id="btn" title="Back to Home">🔙</button>
+            <div class="header-center">
+                <span class="drop-label">COLLECTION 01</span>
+                <p>For boys</p>
+            </div>
+            <div class="header-actions">
+                <button id="open-wish-btn" class="action-pill wish-pill">♥ Saved (<span id="wish-count">0</span>)</button>
+                <button id="open-cart-btn" class="action-pill cart-pill">🛒 Bag (<span id="cart-count">0</span>)</button>
+            </div>
+        </header>
+
+        <!-- Live Search, Price Filter & Sort Toolbar -->
+        <section class="filter-bar">
+            <div class="search-wrap">
+                <input type="text" id="search-input" placeholder="Search jackets, hoodies, cargo, denim..." autocomplete="off">
+            </div>
+            <div class="select-wrap">
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="jacket">Jackets & Outerwear</option>
+                    <option value="hoodie">Hoodies & Tops</option>
+                    <option value="pants">Pants & Denim</option>
+                </select>
+                <select id="price-filter">
+                    <option value="all">All Prices</option>
+                    <option value="under50">Under $50</option>
+                    <option value="50to75">$50 – $75</option>
+                    <option value="over75">Over $75</option>
+                </select>
+                <select id="sort-filter">
+                    <option value="default">Sort: Featured</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- Product Store Grid (Preserving #store, #row1, #row2, #row3, .img) -->
+        <div id="store">
+            <div id="row1">
+                <div class="product-card" data-name="Urban Tech Jacket" data-price="65" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./bg1.jpg" alt="Urban Tech Jacket">
+                    <div class="card-meta">
+                        <div><h3>Urban Tech Jacket</h3><span class="price">$65.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Cyber Cargo Pants" data-price="54" data-cat="pants">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./bg2.jpg" alt="Cyber Cargo Pants">
+                    <div class="card-meta">
+                        <div><h3>Cyber Cargo Pants</h3><span class="price">$54.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Midnight Oversized Hoodie" data-price="48" data-cat="hoodie">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./bg3.jpg" alt="Midnight Oversized Hoodie">
+                    <div class="card-meta">
+                        <div><h3>Midnight Hoodie</h3><span class="price">$48.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Aero Windbreaker" data-price="72" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./bg4.jpg" alt="Aero Windbreaker">
+                    <div class="card-meta">
+                        <div><h3>Aero Windbreaker</h3><span class="price">$72.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Neon Graphic Tee" data-price="32" data-cat="hoodie">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./bg5.jpg" alt="Neon Graphic Tee">
+                    <div class="card-meta">
+                        <div><h3>Neon Graphic Tee</h3><span class="price">$32.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="row2">
+                <div class="product-card" data-name="Street Utility Vest" data-price="59" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./d-2-1.jpg" alt="Street Utility Vest">
+                    <div class="card-meta">
+                        <div><h3>Street Utility Vest</h3><span class="price">$59.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Cyan Trim Joggers" data-price="45" data-cat="pants">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./d-2-2.jpg" alt="Cyan Trim Joggers">
+                    <div class="card-meta">
+                        <div><h3>Cyan Trim Joggers</h3><span class="price">$45.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Varsity Stealth Bomber" data-price="85" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./d-2-3.jpg" alt="Varsity Stealth Bomber">
+                    <div class="card-meta">
+                        <div><h3>Varsity Bomber</h3><span class="price">$85.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Distressed Street Denim" data-price="62" data-cat="pants">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./d-2-4.jpg" alt="Distressed Street Denim">
+                    <div class="card-meta">
+                        <div><h3>Distressed Denim</h3><span class="price">$62.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Heavyweight Crewneck" data-price="42" data-cat="hoodie">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./d-2-5.jpg" alt="Heavyweight Crewneck">
+                    <div class="card-meta">
+                        <div><h3>Heavy Crewneck</h3><span class="price">$42.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="row3">
+                <div class="product-card" data-name="Arctic Stealth Puffer" data-price="95" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./d31.jpg" alt="Arctic Stealth Puffer">
+                    <div class="card-meta">
+                        <div><h3>Arctic Puffer</h3><span class="price">$95.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Monochrome Tracksuit" data-price="78" data-cat="pants">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./d32.jpg" alt="Monochrome Tracksuit">
+                    <div class="card-meta">
+                        <div><h3>Mono Tracksuit</h3><span class="price">$78.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Retro Runner Hoodie" data-price="52" data-cat="hoodie">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./d33.jpg" alt="Retro Runner Hoodie">
+                    <div class="card-meta">
+                        <div><h3>Retro Hoodie</h3><span class="price">$52.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Layered Check Flannel" data-price="49" data-cat="hoodie">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./d34.jpg" alt="Layered Check Flannel">
+                    <div class="card-meta">
+                        <div><h3>Layered Flannel</h3><span class="price">$49.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Horizon Tactical Zip-Up" data-price="68" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./d35.jpg" alt="Horizon Tactical Zip-Up">
+                    <div class="card-meta">
+                        <div><h3>Horizon Zip-Up</h3><span class="price">$68.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="empty-state" class="empty-state" style="display: none;">
+            No products match your search or filter. Try resetting your filters!
+        </div>
+    </div>
+
+    <!-- Quick-View Product Modal -->
+    <div id="qv-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button id="close-qv" class="close-btn">✕</button>
+            <img id="qv-img" src="" alt="Product Preview">
+            <div class="modal-info">
+                <span class="modal-badge">FOR BOYS // 2026 DROP</span>
+                <h2 id="qv-title">Product Title</h2>
+                <div id="qv-price" class="modal-price">$0.00</div>
+                <p class="modal-desc">Crafted from heavyweight 450GSM cotton-poly blend with reinforced seams and signature neon detailing.</p>
+                <div class="size-group">
+                    <span>SELECT SIZE:</span>
+                    <div class="sizes" id="size-buttons">
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                    </div>
+                </div>
+                <button id="modal-add-btn" class="primary-cta">Add Selected Size to Bag</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide-Out Shopping Cart & Wishlist Drawer -->
+    <div id="drawer-overlay" class="drawer-overlay">
+        <aside class="side-drawer">
+            <div class="drawer-header">
+                <h2 id="drawer-title">Your Shopping Bag</h2>
+                <button id="close-drawer" class="close-btn">✕</button>
+            </div>
+            <div id="drawer-body" class="drawer-body"></div>
+            <div id="drawer-footer" class="drawer-footer">
+                <div class="promo-box">
+                    <input type="text" id="promo-input" placeholder="Promo code (try NEON20)">
+                    <button id="apply-promo">Apply</button>
+                </div>
+                <div class="summary-line"><span>Subtotal</span><span id="bag-subtotal">$0.00</span></div>
+                <div class="summary-line" id="discount-line" style="display:none; color:#00f5d4;">
+                    <span>Discount (20%)</span><span id="bag-discount">-$0.00</span>
+                </div>
+                <div class="summary-line total-line"><span>Total</span><span id="bag-total">$0.00</span></div>
+                <button id="checkout-btn" class="primary-cta">Checkout Now</button>
+            </div>
+        </aside>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="boys.js"></script>
+</body>
+</html>

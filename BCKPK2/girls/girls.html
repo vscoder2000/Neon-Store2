@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Girls — NEON // STORE</title>
+    <link rel="stylesheet" href="girls.css">
+</head>
+<body>
+    <div id="am">
+        <!-- Sticky Navigation Header -->
+        <header class="shop-header">
+            <button id="btn" title="Back to Home">🔙</button>
+            <div class="header-center">
+                <span class="drop-label">COLLECTION 02</span>
+                <p>For girls</p>
+            </div>
+            <div class="header-actions">
+                <button id="open-wish-btn" class="action-pill wish-pill">♥ Saved (<span id="wish-count">0</span>)</button>
+                <button id="open-cart-btn" class="action-pill cart-pill">🛒 Bag (<span id="cart-count">0</span>)</button>
+            </div>
+        </header>
+
+        <!-- Live Search, Price Filter & Sort Toolbar -->
+        <section class="filter-bar">
+            <div class="search-wrap">
+                <input type="text" id="search-input" placeholder="Search jackets, hoodies, skirts, denim..." autocomplete="off">
+            </div>
+            <div class="select-wrap">
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="jacket">Jackets & Outerwear</option>
+                    <option value="hoodie">Hoodies & Tops</option>
+                    <option value="pants">Bottoms, Skirts & Sets</option>
+                </select>
+                <select id="price-filter">
+                    <option value="all">All Prices</option>
+                    <option value="under50">Under $50</option>
+                    <option value="50to75">$50 – $75</option>
+                    <option value="over75">Over $75</option>
+                </select>
+                <select id="sort-filter">
+                    <option value="default">Sort: Featured</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- Product Store Grid (Preserving #store, #row1, #row2, #row3, .img) -->
+        <div id="store">
+            <div id="row1">
+                <div class="product-card" data-name="Prism Cropped Jacket" data-price="64" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g11.jpg" alt="Prism Cropped Jacket">
+                    <div class="card-meta">
+                        <div><h3>Prism Jacket</h3><span class="price">$64.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Velvet Street Hoodie" data-price="52" data-cat="hoodie">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g12.jpg" alt="Velvet Street Hoodie">
+                    <div class="card-meta">
+                        <div><h3>Velvet Hoodie</h3><span class="price">$52.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Starlight Cargo Skirt" data-price="46" data-cat="pants">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g13.jpg" alt="Starlight Cargo Skirt">
+                    <div class="card-meta">
+                        <div><h3>Starlight Skirt</h3><span class="price">$46.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Neon Pulse Co-Ord Set" data-price="74" data-cat="pants">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g14.jpg" alt="Neon Pulse Co-Ord Set">
+                    <div class="card-meta">
+                        <div><h3>Neon Pulse Set</h3><span class="price">$74.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Oversized Cloud Tee" data-price="34" data-cat="hoodie">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g15.jpg" alt="Oversized Cloud Tee">
+                    <div class="card-meta">
+                        <div><h3>Cloud Tee</h3><span class="price">$34.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="row2">
+                <div class="product-card" data-name="Cyber Denim Jacket" data-price="79" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g21.jpg" alt="Cyber Denim Jacket">
+                    <div class="card-meta">
+                        <div><h3>Cyber Denim</h3><span class="price">$79.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Aurora Parachute Pants" data-price="58" data-cat="pants">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g22.jpg" alt="Aurora Parachute Pants">
+                    <div class="card-meta">
+                        <div><h3>Aurora Pants</h3><span class="price">$58.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Pastel Satin Bomber" data-price="82" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g23.jpg" alt="Pastel Satin Bomber">
+                    <div class="card-meta">
+                        <div><h3>Pastel Bomber</h3><span class="price">$82.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Knit Lounge Set" data-price="66" data-cat="pants">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g24.jpg" alt="Knit Lounge Set">
+                    <div class="card-meta">
+                        <div><h3>Knit Lounge Set</h3><span class="price">$66.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Magenta Track Jacket" data-price="60" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g25.jpg" alt="Magenta Track Jacket">
+                    <div class="card-meta">
+                        <div><h3>Track Jacket</h3><span class="price">$60.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="row3">
+                <div class="product-card" data-name="Electric Glow Puffer" data-price="92" data-cat="jacket">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g31.jpg" alt="Electric Glow Puffer">
+                    <div class="card-meta">
+                        <div><h3>Electric Puffer</h3><span class="price">$92.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="High-Waist Wide Denim" data-price="61" data-cat="pants">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g32.jpg" alt="High-Waist Wide Denim">
+                    <div class="card-meta">
+                        <div><h3>Wide-Leg Denim</h3><span class="price">$61.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Graphic Mesh Top" data-price="36" data-cat="hoodie">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g33.jpg" alt="Graphic Mesh Top">
+                    <div class="card-meta">
+                        <div><h3>Mesh Graphic Top</h3><span class="price">$36.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Studio Fleece Zip-Up" data-price="55" data-cat="hoodie">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g34.jpg" alt="Studio Fleece Zip-Up">
+                    <div class="card-meta">
+                        <div><h3>Studio Fleece</h3><span class="price">$55.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Lunar Street Dress" data-price="68" data-cat="pants">
+                    <button class="heart-btn" title="Save to Wishlist">♥</button>
+                    <img class="img" src="./g35.jpg" alt="Lunar Street Dress">
+                    <div class="card-meta">
+                        <div><h3>Lunar Dress</h3><span class="price">$68.00</span></div>
+                        <button class="quick-add">+ Bag</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="empty-state" class="empty-state" style="display: none;">
+            No products match your search or filter. Try resetting your filters!
+        </div>
+    </div>
+
+    <!-- Quick-View Product Modal -->
+    <div id="qv-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button id="close-qv" class="close-btn">✕</button>
+            <img id="qv-img" src="" alt="Product Preview">
+            <div class="modal-info">
+                <span class="modal-badge">FOR GIRLS // 2026 DROP</span>
+                <h2 id="qv-title">Product Title</h2>
+                <div id="qv-price" class="modal-price">$0.00</div>
+                <p class="modal-desc">Crafted from heavyweight 450GSM cotton-poly blend with tailored streetwear silhouette and signature neon accents.</p>
+                <div class="size-group">
+                    <span>SELECT SIZE:</span>
+                    <div class="sizes" id="size-buttons">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn active" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                    </div>
+                </div>
+                <button id="modal-add-btn" class="primary-cta">Add Selected Size to Bag</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide-Out Shopping Cart & Wishlist Drawer -->
+    <div id="drawer-overlay" class="drawer-overlay">
+        <aside class="side-drawer">
+            <div class="drawer-header">
+                <h2 id="drawer-title">Your Shopping Bag</h2>
+                <button id="close-drawer" class="close-btn">✕</button>
+            </div>
+            <div id="drawer-body" class="drawer-body"></div>
+            <div id="drawer-footer" class="drawer-footer">
+                <div class="promo-box">
+                    <input type="text" id="promo-input" placeholder="Promo code (try NEON20)">
+                    <button id="apply-promo">Apply</button>
+                </div>
+                <div class="summary-line"><span>Subtotal</span><span id="bag-subtotal">$0.00</span></div>
+                <div class="summary-line" id="discount-line" style="display:none; color:#ff5ca8;">
+                    <span>Discount (20%)</span><span id="bag-discount">-$0.00</span>
+                </div>
+                <div class="summary-line total-line"><span>Total</span><span id="bag-total">$0.00</span></div>
+                <button id="checkout-btn" class="primary-cta">Checkout Now</button>
+            </div>
+        </aside>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="girls.js"></script>
+</body>
+</html>
